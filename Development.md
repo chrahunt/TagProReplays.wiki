@@ -121,3 +121,13 @@ program that takes schemas and runs validations on them:
 https://github.com/mafintosh/is-my-json-valid
 
 One part of JSON schema that isn't implemented in most JSON-schema-based validators is resolving of external references. Some, like is-my-json-valid, allow you to define schemas to be used when referenced in the schema you pass to the validator constructor. In that case, you just need to iterate and pre-load your referenced schemas.
+
+## File System API
+
+How to view FileSystem contents in Chrome apps - [stack overflow](http://stackoverflow.com/questions/6810265/file-browser-access-to-chromes-sandboxed-filesystems)
+
+FileSystem has a name and root, root is a DirectoryEntry, which is a directory-like interface to interact with contained files.
+
+`DirectoryReader` has method `readEntries` which takes a success and error callback. It should be called repeatedly until an empty array is returned, indicating that the end of the list has been reached. the array passed to the success callback has [entries](https://developer.mozilla.org/en-US/docs/Web/API/Entry).
+
+FileSystem Errors and Exceptions - [w3.org](http://www.w3.org/TR/2012/WD-file-system-api-20120417/#errors-and-exceptions)
