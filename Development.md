@@ -43,7 +43,8 @@ Specific Questions - for items that don't fall under general categories
     - The spec doesn't define anything, but in most modern browsers you're good up to 2^28 chars, i.e. 500mb
 * What's the limit on the length of a string in JavaScript? - [stack overflow](http://stackoverflow.com/questions/4695187/javascript-maximum-size-for-types)
     - The spec doesn't say much, but in most modern browsers you're good up to 2^28 chars, i.e. 500mb
-
+* How to reference extension resources from CSS? - [stack overflow](http://stackoverflow.com/questions/4535816/how-to-use-font-face-on-a-chrome-extension-in-a-content-script)
+    - use `url('chrome-extension://__MSG_@@extension_id__/path/to/resource.png')` and make sure to add to `web_accessible_resources` in manifest
 Specific Answers - answers to questions we've had along the way
 * Do elements (such as images) need to be added to the `document` in order to be used for canvas drawing? No.
 * Can blobs be stored in `chrome.storage`? No, an object is returned, but without the data.
