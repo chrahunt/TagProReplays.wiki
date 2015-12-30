@@ -52,11 +52,17 @@ Specific Answers - answers to questions we've had along the way
 
 ## JSON Schema
 
-[Main website](http://jsonschema.net/#/)
+[Main website](http://json-schema.org/)
+
+[JSON Schema Creator](http://jsonschema.net/#/)
+
+[JSON Schema visualizer](https://chrome.google.com/webstore/detail/json-browser/hngfgkmimoikmpohakflgadcajkfnoba?hl=en)
 
 [JSON Schema book (great!)](http://spacetelescope.github.io/understanding-json-schema/)
 
 - [Arrays](http://spacetelescope.github.io/understanding-json-schema/reference/array.html)
+
+JSON Schema allows definition of the structure of JSON. It is to JSON what XSD is to XML.
 
 Validating against a schema is just one part of validating data. It is the structural level of the information and only needs to adhere to that. The actual content apart from the types needs to be validated in another pass as the semantic ("meaningful") level.
 
