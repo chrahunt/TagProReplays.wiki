@@ -17,8 +17,8 @@ Export some replays
 
 Rendering
 - Render a short replay and make sure it looks ok
--- Make sure the menu reflects the rendering status in real time
--- When the rendering is finished it should end with a check
+  - Make sure the menu reflects the rendering status in real time
+  - When the rendering is finished it should end with a check
 - Render multiple short replays and ensure they do the above in sequence.
 - Render a long replay and ensure that no error occurs
 
@@ -27,24 +27,24 @@ Movie download
 - The downloaded movie should be playable and the same one that was clicked on in the menu
 
 Replay deletion
-	- Replay should be deleted, removed from menu, and not come back on refresh.
-		○ Metadata should be removed from the background page local storage
-		○ No error should be present on the background page
+- Replay should be deleted, removed from menu, and not come back on refresh.
+  - Metadata should be removed from the background page local storage
+  - No error should be present on the background page
 
 Replay sorting
-	- make sure sorting works with replays on the relevant facets
+- make sure sorting works with replays on the relevant facets
 
 Replay renaming
 - rename replay from the main menu, the relevant line should be replaced with the new name
 
 Setting textures
 - Try to set combinations of textures in the settings texture picker
-- After setting a custom texture, ensure it shows up in the previewer when the 'use custom textures' box is checked. - FAILED, duplicate
+- After setting a custom texture, ensure it shows up in the previewer when the 'use custom textures' box is checked.
 - Make sure custom textures show up in rendering.
 
 Setting settings
 - After setting some settings they should persist on page refresh.
--- record key, FPS, duration, 
+  - record key, FPS, duration
 - Settings should persist across tagpro server websites.
 
 Rendering with textures
@@ -68,21 +68,21 @@ Replay previewing
 - preview an imported replay
 - preview a saved replay
 - Using different options
--- show spin
--- show splats
--- show clock and score
--- with custom textures
+  - show spin
+  - show splats
+  - show clock and score
+  - with custom textures
 
 Replay preview interface
 - Deletion of a replay should work the same as deletion of the single replay.
 - Previewer interface should allow:
--- Clicking the middle of the progress bar should pause the replay and pressing play again should restart it
--- Playing cropped replay with neither start nor end selected explicitly
--- Cropping replay
--- Cropping and replacing replay
---- with new name
---- overwriting old
--- Renaming replay
+  - Clicking the middle of the progress bar should pause the replay and pressing play again should restart it
+  - Playing cropped replay with neither start nor end selected explicitly
+  - Cropping replay
+  - Cropping and replacing replay
+    - with new name
+    - overwriting old
+  - Renaming replay
 
 Recording:
 - Using record key
@@ -90,4 +90,5 @@ Recording:
 - Recorded replay should have duration set in settings
 - Recording should not happen if extension is disabled
 - Recorded replay should trim off beginning from pre-game
+
 Pressing and holding the recording hotkey should only record on initial keypress
