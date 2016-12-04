@@ -1,5 +1,7 @@
 Manual tests to be carried out as-needed:
 
+# Recording / background page saving
+
 Record some replays with other players in it on various maps with powerups, rolling bombs, juke juices.
 - 10 of them across 3 games
 
@@ -7,13 +9,19 @@ Record replay after changing duration from default
 Record replay after changing record key.
 Record replay after changing FPS.
 
+# Replay import
+
 Import some replays
 - successfully import 40 replays
 - successfully import 200 replays
 
+# Replay export
+
 Export some replays
 - export 1 - validate the text content
 - export 5 - validate the zip
+
+# Rendering (background page/renderer)
 
 Rendering
 - Render a short replay and make sure it looks ok
@@ -22,7 +30,8 @@ Rendering
 - Render multiple short replays and ensure they do the above in sequence.
 - Render a long replay and ensure that no error occurs
 
-Menu interface:
+# Replay management menu
+
 Movie download
 - The downloaded movie should be playable and the same one that was clicked on in the menu
 
@@ -47,13 +56,6 @@ Setting settings
   - record key, FPS, duration
 - Settings should persist across tagpro server websites.
 
-Rendering with textures
-Viewing with different textures
-
-Actual replay recreation:
-- player spawns should show up
-- players that switch teams should be the correct color
-
 Replay list interface
 - shift-click selection
 
@@ -61,6 +63,13 @@ Replay menu
 - The menu with no replays should have a 'no replays' message displayed
 - Importing a replay into an empty menu should remove the message and display the imported replay
 - Deleting all replays should display the 'no replays' message
+
+Rendering with textures
+Viewing with different textures
+
+Actual replay recreation:
+- player spawns should show up
+- players that switch teams should be the correct color
 
 Replay previewing
 - It should be possible to preview a replay
@@ -76,13 +85,23 @@ Replay previewing
 Replay preview interface
 - Deletion of a replay should work the same as deletion of the single replay.
 - Previewer interface should allow:
-  - Clicking the middle of the progress bar should pause the replay and pressing play again should restart it
+  - Clicking the middle of the progress bar when paused should move the playback to that location
+  - Clicking the middle of the progress bar when playing should continue playing starting at that location
+  - Clicking the screen should start/stop playback
+  - Once the end of playback has been reached a restart button should appear
+  - Pause/play
   - Playing cropped replay with neither start nor end selected explicitly
   - Cropping replay
+  - Dismissing crop bars should cause the cropped replay to use the start/end of the replay
   - Cropping and replacing replay
     - with new name
-    - overwriting old
+    - with same name
+  - Setting begin crop before and and end crop before begin should remove the conflicting crop in favor of the new one.
   - Renaming replay
+  - left/right arrow keys should advance a paused replay but do nothing to a playing one
+  - previewer should resize with window (up to the maximum width/height)
+  - clicking outside the previewer should close it
+  - opening another replay in the previewer should look as expected (no crop bars visible, starting at the beginning of the replay)
 
 Recording:
 - Using record key
