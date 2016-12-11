@@ -1,8 +1,8 @@
-Manual tests to be carried out as-needed:
+Manual tests to be carried out as-needed, organized by user action and extension action
 
 # Recording / background page saving
 
-Record some replays with other players in it on various maps with powerups, rolling bombs, juke juices.
+Record some replays with other players in it on various maps with powerups, starting in the middle of the game, starting at the beginning of the game
 - 10 of them across 3 games
 
 Record replay after changing duration from default
@@ -12,8 +12,12 @@ Record replay after changing FPS.
 # Replay import
 
 Import some replays
-- successfully import 40 replays
-- successfully import 200 replays
+- should be able to successfully import 40 replays
+- should be able to successfully import 200 replays
+- should import a single replay known to be invalid (\#validation)
+-- result: a dialog box appears stating the replay is invalid along with more information
+- import several replays where one or two are known to be invalid (\#validation)
+-- result: when the invalid replays are encountered rendering should pause until the user dismisses the dialog and then should continue
 
 # Replay export
 
