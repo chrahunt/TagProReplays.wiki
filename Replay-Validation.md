@@ -5,6 +5,8 @@ Validation takes place in two parts: schema validation and semantic validation. 
 1. Validating the structure (objects have expected properties, types of the different nodes, integers, null values, arrays where we expect)
 2. Some value validation (based on enums or patterns)
 
+The schemas defining the version 1 format of the replay files can be seen [here](https://github.com/chrahunt/TagProReplays/tree/master/src/schemas/1). The Space Telescope Science Institute has a JSON schema tutorial [here](https://spacetelescope.github.io/understanding-json-schema/) that can serve as a great introduction.
+
 Semantic validation is just whatever validation is applied that isn't covered by the above. Usually related to correlating different parts of the replay data structure, for example:
 
 1. At least one player exists
