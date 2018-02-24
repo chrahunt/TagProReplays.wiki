@@ -45,7 +45,7 @@ The other issue is compilation of the image. If we want to stick with webm forma
 Another possibility is the [MediaRecorder API](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder) which can generate a webm/mp4 directly from canvas. Current difficulties include:
 
 1. MediaRecorder does not work on canvas on a non-visible page. (source?)
-2. MediaRecorder/track does not seem to be able to take a specific time per frame if we already know it (which we do), so the output is going to be dependent on either the input fps or the live rendering of the replay to canvas.
+2. MediaRecorder/track does not seem to be able to take a specific time per frame if we already know it (which we do), so the output is going to be dependent on either the input fps or the live rendering of the replay to canvas. Maybe the solution [here](https://stackoverflow.com/questions/44156528/canvas-doesnt-repaint-when-tab-inactive-backgrounded-for-recording-webgl/44172801#44172801) can be adapted to provide the frames at the correct times.
 3. When recording the in-page-previewer with MediaRecorder, playback was slowed and the rendered file was also slow.
 
 There are also a few issues with MediaRecorder in Chrome: [can't capture on hidden elements](https://bugs.chromium.org/p/chromium/issues/detail?id=653548#) and [can't capture on backgrounded tabs](https://bugs.chromium.org/p/chromium/issues/detail?id=639105). Some testing is needed to see if the second case also applies to background pages associated with extensions.
